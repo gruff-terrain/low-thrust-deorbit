@@ -1,0 +1,32 @@
+{
+    "sat_1":
+    {
+        "a_km": 6585.1363,
+        "e": 0.0001,
+        "i_deg": 97.5,
+        "raan_deg": 100,
+        "argp_deg": 200,
+        "true_anom_deg": 50,
+        "m_prop_kg": 0.3
+    },
+    "sat_2":
+    {
+        "a_km": 6578.1363,
+        "e": 0.0001,
+        "i_deg": 97.5,
+        "raan_deg": 100,
+        "argp_deg": 200,
+        "true_anom_deg": 50,
+        "m_prop_kg": 0.2
+    },
+    "sat_3":
+    {
+        "a_km": 6578.1363,
+        "e": 0.0001,
+        "i_deg": 97.5,
+        "raan_deg": 100,
+        "argp_deg": 200,
+        "true_anom_deg": 50,
+        "m_prop_kg": 0.1
+    }
+}
