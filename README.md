@@ -7,7 +7,7 @@ The program will solve this low-thrust problem for a set of N satellites with in
 ```
 200 km <= altitude <= 210 km
 0.001 <= ecc <= 0.01
-0.1 <= propellant mass <= 0.5
+0.1 kg <= propellant mass <= 0.5 kg
 ```
 
 Below is a description of the included files and instructions for building and running the optimization.
