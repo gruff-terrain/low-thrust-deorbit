@@ -4,9 +4,11 @@ This is a self-contained direct method low-thrust planning demo for the simple c
 
 The program will solve this low-thrust problem for a set of N satellites with initial orbit conditions defined either in an input json or the initial conditions can be randomly chosen. The dynamics are modeled using Gauss Variational Equations, a simplified atmospheric drag model, and simple low-thrust prop system model. Due to the model's simplicity, the randomized initial conditions are constrained to allow the solver to find an interesting solution. Satellites that start at too high of an altitude above the target de-orbit altitude of 100 km will cause the program to run for too long and satellites that have too large of propellant mass will result in the trivial solution in which it is impossible to expend all of the propellant by the time the target altitude is reached. If using the json input method, it is recommended to keep the following parameters roughly within these constraints:
 
+```
 200 km <= altitude <= 210 km
 0.001 <= ecc <= 0.01
 0.1 <= propellant mass <= 0.5
+```
 
 Below is a description of the included files and instructions for building and running the optimization.
 
